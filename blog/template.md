@@ -5,21 +5,26 @@ excerpt: "Blog card."
 description: "Metadata description."
 ---
 
-# {{ main heading }}
+# Title
 
-First paragraph
+First paragraph of text
 
-## Subheading Example
+## Heading
 
 Standard Markdown applies:
 
 - Lists  
+
 - Code blocks  
-- Images  
-- Quotes  
-
-### Code Block Example
-
 ```js
 console.log("Hello, world!");
 ```
+- Images  
+![](https://picsum.photos/200/300)
+
+- Quotes  
+
+
+### Subheading
+
+I'm a teapot
